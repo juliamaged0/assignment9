@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner | Assignment 8</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo-container">
+            <div class="logo-icon"><i class="fas fa-utensils"></i></div>
+            <div class="logo-text">
+                <h1>What's For Dinner</h1>
+                <p>Your daily meal inspiration</p>
+            </div>
+        </div>
+        <div class="nav-tools">
+            <i class="far fa-bookmark"></i>
+            <i class="fas fa-history"></i>
+            <i class="fas fa-cog"></i>
+            <img src="https://i.pravatar.cc/150?u=recipe" alt="User" class="profile-avatar">
+        </div>
+    </header>
+
+    <main class="wrapper">
+        <div class="main-card">
+            
+            <!-- Left Section: Visuals -->
+            <section class="visual-side">
+                <div class="rating-tag">
+                    <i class="fas fa-star"></i> <span id="rating-val">4.7</span> 
+                    <small>(<span id="reviews-count">312</span> reviews)</small>
+                </div>
+                
+                <img id="meal-img" src="" alt="Meal Image">
+
+                <div class="quick-stats">
+                    <div class="stat-box">
+                        <i class="far fa-clock"></i>
+                        <span>Prep Time</span>
+                        <strong id="prep-time">15 min</strong>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-fire"></i>
+                        <span>Cook Time</span>
+                        <strong id="cook-time">25 min</strong>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-users"></i>
+                        <span>Servings</span>
+                        <strong id="servings">4 people</strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Section: Info & Tabs -->
+            <section class="info-side">
+                <div class="category-tags">
+                    <span class="tag difficulty" id="meal-level">Intermediate</span>
+                    <span class="tag cuisine" id="meal-category">Asian</span>
+                    <div class="action-icons">
+                        <div class="icon-btn"><i class="far fa-bookmark"></i></div>
+                        <div class="icon-btn"><i class="fas fa-share-alt"></i></div>
+                    </div>
+                </div>
+
+                <h2 id="meal-title">Thai Green Curry</h2>
+                <p class="meal-description" id="meal-desc">Vibrant and aromatic curry with vegetables and coconut milk</p>
+
+                <!-- Tabs Navigation -->
+                <nav class="tabs-nav">
+                    <button class="tab-link active" onclick="openTab(event, 'ingredients')">
+                        <i class="fas fa-list-ul"></i> Ingredients
+                    </button>
+                    <button class="tab-link" onclick="openTab(event, 'instructions')">
+                        <i class="fas fa-book-open"></i> Instructions
+                    </button>
+                    <button class="tab-link" onclick="openTab(event, 'nutrition')">
+                        <i class="fas fa-chart-pie"></i> Nutrition
+                    </button>
+                    <button class="tab-link" onclick="openTab(event, 'tips')">
+                        <i class="fas fa-lightbulb"></i> Chef's Tips
+                    </button>
+                </nav>
+
+                <!-- Tabs Content -->
+                <div class="tab-window">
+                    <div id="ingredients" class="tab-content active"></div>
+                    <div id="instructions" class="tab-content"></div>
+                    <div id="nutrition" class="tab-content"></div>
+                    <div id="tips" class="tab-content"></div>
+                </div>
+
+                <div class="footer-action">
+                    <button class="refresh-btn" onclick="generateRandomMeal()">
+                        <i class="fas fa-sync-alt"></i> Try Another Recipe
+                    </button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
